@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo de Carros</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+
+    <nav class="barra-nav">
+        <span class="nav-titulo">Mi Proyecto</span>
+        <div class="nav-links">
+            <a href="index.html"  class="nav-link">Harry Potter</a>
+            <a href="carros.html" class="nav-link activo">Carros</a>
+            <a href="perfil.html" class="nav-link">Mi Perfil</a>
+        </div>
+    </nav>
+
+    <div class="titulo-seccion">
+        <h1>Catalogo de Superautos</h1>
+        <p>20 de los autos mas rapidos y poderosos del mundo</p>
+    </div>
+
+    <div class="botones-filtro">
+        <button onclick="filtrarCarros('todos', this)"     class="boton-casa activo">Todos</button>
+        <button onclick="filtrarCarros('europeo', this)"   class="boton-casa">Europeos</button>
+        <button onclick="filtrarCarros('americano', this)" class="boton-casa">Americanos</button>
+        <button onclick="filtrarCarros('japones', this)"   class="boton-casa">Japoneses</button>
+    </div>
+
+    <div id="contenedor-carros" class="grilla-tarjetas"></div>
+
+    <script src="carros.js"></script>
+    <script>
+        if (window !== window.top) {
+            document.querySelector('.barra-nav').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>

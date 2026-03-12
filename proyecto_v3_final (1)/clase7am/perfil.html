@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+ 
+    <nav class="barra-nav">
+        <span class="nav-titulo">Mi Proyecto</span>
+        <div class="nav-links">
+            <a href="index.html"  class="nav-link">Harry Potter</a>
+            <a href="carros.html" class="nav-link">Carros</a>
+            <a href="perfil.html" class="nav-link activo">Mi Perfil</a>
+        </div>
+    </nav>
+
+
+    <div id="contenedor-perfil">
+        <p style="text-align:center; padding:40px; color:#888;">Cargando perfil...</p>
+    </div>
+
+    <script src="perfil.js"></script>
+    <script>
+        if (window !== window.top) {
+            document.querySelector('.barra-nav').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>

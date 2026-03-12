@@ -1,0 +1,38 @@
+{
+  "nombre": "Estudiante de Sistemas",
+  "titulo": "Estudiante de Ingeniería de Sistemas",
+  "descripcion": "Hola! Soy estudiante de sistemas con conocimientos en Java y Python. Me apasiona la programación y estoy aprendiendo desarrollo web. Este proyecto es parte de mi proceso de aprendizaje.",
+  "ubicacion": "Cali, Colombia",
+  "email": "tucorreo@email.com",
+  "github": "tuusuario",
+  "foto": "https://api.dicebear.com/7.x/avataaars/svg?seed=sistemas",
+
+  "habilidades": [
+    { "nombre": "Java",        "nivel": 75 },
+    { "nombre": "Python",      "nivel": 70 },
+    { "nombre": "HTML",        "nivel": 55 },
+    { "nombre": "CSS",         "nivel": 50 },
+    { "nombre": "JavaScript",  "nivel": 45 }
+  ],
+
+  "proyectos": [
+    {
+      "nombre": "Harry Potter App",
+      "descripcion": "Página web que muestra personajes de Harry Potter usando una API. Se puede filtrar por casa.",
+      "tecnologias": ["HTML", "CSS", "JavaScript"],
+      "link": "index.html"
+    },
+    {
+      "nombre": "Catálogo de Carros",
+      "descripcion": "Catálogo de superautos que lee datos desde un archivo JSON local. Incluye barras de velocidad y modal.",
+      "tecnologias": ["HTML", "CSS", "JavaScript", "JSON"],
+      "link": "carros.html"
+    },
+    {
+      "nombre": "Portafolio Personal",
+      "descripcion": "Este portafolio que estás viendo ahora mismo. Hecho con HTML, CSS, JavaScript y JSON.",
+      "tecnologias": ["HTML", "CSS", "JavaScript", "JSON"],
+      "link": "perfil.html"
+    }
+  ]
+}

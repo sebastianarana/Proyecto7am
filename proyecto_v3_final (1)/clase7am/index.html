@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto Web</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+  
+        .seccion-iframe {
+            margin: 20px auto;
+            max-width: 1300px;
+            padding: 0 16px;
+        }
+
+        .seccion-iframe h2 {
+            font-size: 20px;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 3px solid #e84040;
+        }
+
+        .seccion-iframe iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+ 
+    <nav class="barra-nav">
+        <span class="nav-titulo">Mi Proyecto</span>
+        <div class="nav-links">
+            <a href="index.html"  class="nav-link activo">Harry Potter</a>
+            <a href="carros.html" class="nav-link">Carros</a>
+            <a href="perfil.html" class="nav-link">Mi Perfil</a>
+        </div>
+    </nav>
+
+
+    <div class="titulo-seccion">
+        <h1>Personajes de Harry Potter</h1>
+        <p>Haz clic en cualquier personaje para ver su informacion</p>
+    </div>
+
+ 
+    <div class="botones-filtro">
+        <button onclick="filtrarCasa('todos', this)"      class="boton-casa activo">Todos</button>
+        <button onclick="filtrarCasa('Gryffindor', this)" class="boton-casa gryffindor">Gryffindor</button>
+        <button onclick="filtrarCasa('Slytherin', this)"  class="boton-casa slytherin">Slytherin</button>
+        <button onclick="filtrarCasa('Hufflepuff', this)" class="boton-casa hufflepuff">Hufflepuff</button>
+        <button onclick="filtrarCasa('Ravenclaw', this)"  class="boton-casa ravenclaw">Ravenclaw</button>
+    </div>
+
+  
+    <div id="contenedor" class="grilla-tarjetas"></div>
+
+    <script src="script.js"></script>
+
+
+    <div class="seccion-iframe">
+        <h2>🚗 Catalogo de Carros</h2>
+        <iframe src="carros.html"></iframe>
+    </div>
+
+
+    <div class="seccion-iframe">
+        <h2>👤 Mi Perfil</h2>
+        <iframe src="perfil.html"></iframe>
+    </div>
+
+</body>
+</html>
